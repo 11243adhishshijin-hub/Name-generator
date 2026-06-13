@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>NovaName AI</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style2.css">
+</head>
+
+<body>
+
+<div class="app">
+
+<header>
+<div class="brand">NovaName</div>
+<div class="sub">AI Brand Identity Generator</div>
+</header>
+
+<div class="panel">
+
+<input id="prompt" placeholder="Describe your idea (e.g. luxury coffee brand, AI startup...)" />
+
+<select id="industry">
+<option value="startup">Startup</option>
+<option value="tech">Tech</option>
+<option value="luxury">Luxury</option>
+<option value="gaming">Gaming</option>
+</select>
+
+<select id="style">
+<option value="modern">Modern</option>
+<option value="premium">Premium</option>
+<option value="fun">Fun</option>
+<option value="minimal">Minimal</option>
+</select>
+
+<select id="length">
+<option value="short">Short</option>
+<option value="medium">Medium</option>
+<option value="long">Long</option>
+</select>
+
+<button id="generateBtn">Generate</button>
+
+</div>
+
+<div id="status"></div>
+
+<div id="results"></div>
+
+</div>
+
+<script src="script2.js"></script>
+</body>
+</html>
